@@ -52,7 +52,7 @@ jobs:
         env:
           BUILDX_NO_DEFAULT_ATTESTATIONS: 1
   integration-test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     name: Integration tests
     needs: docker-publish
     permissions:
